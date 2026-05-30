@@ -1,0 +1,6 @@
+{
+  "name": "myarsip",
+  "description": "Aplikasi pengelolaan berkas arsip digital berbasis Android dengan manajemen hak akses Admin dan User.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
